@@ -432,7 +432,7 @@ https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148801.ts
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wjqC7RYx/20240823_024150.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Sony Ten 2
 #KODIPROP:inputstream=inputstream.adaptive
@@ -654,7 +654,8 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/T6S375Z339BMDL/7334/inde
 #EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=1440000,BANDWIDTH=1790000,RESOLUTION=1280x720,FRAME-RATE=25.000,CODECS="avc1.4d401f,mp4a.40.2",CLOSED-CAPTIONS=NONE tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2lJmgA-bjp63oxrB4WA_9QGyYD-vykpSCI5J-2VwYBnJkNMlVBbN3xk5Z5eKQee2wvBWGf97Znj8B5KmnOFHcO759x9-Q3n5MxIoCHG5_e3zVuqogJhrXA1woO7Z5YpkcTqXdx4yoKUi0h-eZMxU64QEMX2wnY8zW1fJ2lcU3gdgaA4BGHGBQdHpvADKL/s1280/PicRetouch_20250305_092253555.png" group-title="SONY",SONY SPORTS TEN 1
-http://103.114.11.37:8081/Sony-sports-1/index.m3u8?token=sboxcast
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
+#http://103.114.11.37:8081/Sony-sports-1/index.m3u8?token=sboxcast
 
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2lJmgA-bjp63oxrB4WA_9QGyYD-vykpSCI5J-2VwYBnJkNMlVBbN3xk5Z5eKQee2wvBWGf97Znj8B5KmnOFHcO759x9-Q3n5MxIoCHG5_e3zVuqogJhrXA1woO7Z5YpkcTqXdx4yoKUi0h-eZMxU64QEMX2wnY8zW1fJ2lcU3gdgaA4BGHGBQdHpvADKL/s1280/PicRetouch_20250305_092253555.png" group-title="SONY",SONY SPORTS TEN 2
 http://103.114.11.37:8081/Sony-sports-2/index.m3u8?token=sboxcast
