@@ -335,6 +335,9 @@ http://31.43.191.125:8080/vip4471772705519/d567ed804869/157334
 #EXTM3U
 #EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=1440000,BANDWIDTH=1790000,RESOLUTION=1280x720,FRAME-RATE=25.000,CODECS="avc1.4d401f,mp4a.40.2",CLOSED-CAPTIONS=NONE tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 tvg-id="ASpor.tr@SD" tvg-name="A Spor" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/a-spor-537eb67565.png" tvg-chno="436" channel-id="ASpor.tr@SD" tvg-country="TR" tvg-language="tur" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",A Spor
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/v8JPQjFK/laliga.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Laliga HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -346,8 +349,8 @@ https://abfjk4haaaaaaaampv6ofhkihi4r6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://mycoffeetime.net/play/tSDRdsaoGGQ2qYgRPDEe9q-qMIzoahbJArH3W3vOiEaB97nXMpWmLb0Ts759Tjsp/m3u8
-#http://livetv.akr4m.com:8080/bdtv/restrem/2.m3u8
+https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rFKBNjwP/Ptvsportslogo2023.webp" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",PTV
 #KODIPROP:inputstream=inputstream.adaptive
@@ -471,14 +474,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://hls.iptv-th.workers.dev/live/80/playlist.m3u8
+http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78381.ts
 
 #EXTINF:-1 group-title="𝐒𝐩𝐨𝐫𝐭𝐬1" tvg-logo="https://i.postimg.cc/B6TPgPPT/20250120_193903.png",Bein Sports 5
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://hls.iptv-th.workers.dev/live/115/playlist.m3u8
+http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78382.ts
 
 #EXTINF:-1 group-title="𝐒𝐩𝐨𝐫𝐭𝐬1" tvg-logo="https://i.postimg.cc/B6TPgPPT/20250120_193903.png",Bein Sports 6
 #KODIPROP:inputstream=inputstream.adaptive
