@@ -196,43 +196,23 @@ http://203.81.84.130/hls/mwd/index.m3u8
 #EXTINF:-1 group-title="MYANMAR"tvg-logo="https://i.postimg.cc/D0vFRw7W/Screenshot-20261022-065443-Sky-TV.jpg",022.MWD _Variety
 http://203.81.84.130/hls/mwd_variety/index.m3u8
 
-#EXTINF:-1 group-title="MYANMAR"tvg-logo="https://i.imgur.com/4XV7cjU.png",023.MWD_document
+#EXTINF:-1 group-title="MYANMAR"tvg-logo="https://i.postimg.cc/W1h8hQw4/Screenshot-20261203-064942-Sky-TV.jpg",023.MWD_document
 http://203.81.84.130/hls/mwd_movie/index.m3u8
 
 #EXTINF:-1 group-title="MYANMAR"tvg-logo="https://i.postimg.cc/FKd5km3T/Screenshot-20261129-141438-IPTV-Pro.jpg",023.Uni TV
 https://live.unitvmm.com/live/unitv01/playlist.m3u8
 
 #EXTINF:-1 group-title="MYANMAR"tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6e/Channel_9_Myanmar_Logo.jpg",024.5plus
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://streammain.myanmartvchannels.com:8443/website-channel9-stream/website-channel9-stream/chunks.m3u8?nimblesessionid=683&wmsAuthSign=c2VydmVyX3RpbWU9MTAvMjUvMjAyNiAxMTo1NDowMCBQTSZoYXNoX3ZhbHVlPTR0Rm05cUVGNUFpN3NEWGExeGlIZnc9PSZ2YWxpZG1pbnV0ZXM9MTAmaWQ9MTc5Mjk3MjQ0MDQ1ODU2Njk
-#https://mrtvott.com/cache/MRTV-HD/master.m3u8
+https://mrtvott.com/cache/MRTV-HD/master.m3u8
 
 #EXTINF:-1 group-title="MYANMAR"tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6e/Channel_9_Myanmar_Logo.jpg",024.Channel 9
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://mmtvs.exliatycl.online/channel9/stream.m3u8
-#https://mrtvott.com/cache/MRTV-HD/master.m3u8
+https://mrtvott.com/cache/MRTV-HD/master.m3u8
 
 
 #EXTINF:-1 group-title="MYANMAR"tvg-logo="https://i.ibb.co/prZPLp0Q/Screenshot-20261019-214056-Chrome.jpg",025.Channel K
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://streammain.myanmartvchannels.com:8443/website-channel9-stream/website-channel9-stream/chunks.m3u8?nimblesessionid=690&wmsAuthSign=c2VydmVyX3RpbWU9MTAvMjYvMjAyNiAxMjoxMjoxMCBBTSZoYXNoX3ZhbHVlPXAraU8zL2dGQnVpelhNMDFKOSt2MVE9PSZ2YWxpZG1pbnV0ZXM9MTAmaWQ9MTc5Mjk3MzUzMDI5NjcwMzk
-#https://mrtvott.com/cache/MRTV-HD/master.m3u8
+https://mrtvott.com/cache/MRTV-HD/master.m3u8
 
 #EXTINF:-1 group-title="MYANMAR" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/77/Channel_7_myanmar.png/revision/latest?cb=20191211065313", Channel 7
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 https://pplive.comquas.com:5443/LiveApp/streams/CLcBFN71NkF61709008601656.m3u8
 
 #EXTINF:-1 group-title="MYANMAR" tvg-logo="https://www.mahar.app/_next/image?url=%2Fimage%2Fbanner.png&w=384&q=75",Mahar TV
