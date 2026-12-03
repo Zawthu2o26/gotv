@@ -446,7 +446,7 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-http://103.114.11.37:8081/Sony-sports-4/index.m3u8?token=sboxcast
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/441hHtgZ/20250120_193746.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Bein Sports 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -668,7 +668,7 @@ http://103.114.11.37:8081/Sony-sports-4/index.m3u8?token=sboxcast
 
 
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2lJmgA-bjp63oxrB4WA_9QGyYD-vykpSCI5J-2VwYBnJkNMlVBbN3xk5Z5eKQee2wvBWGf97Znj8B5KmnOFHcO759x9-Q3n5MxIoCHG5_e3zVuqogJhrXA1woO7Z5YpkcTqXdx4yoKUi0h-eZMxU64QEMX2wnY8zW1fJ2lcU3gdgaA4BGHGBQdHpvADKL/s1280/PicRetouch_20250305_092253555.png" group-title="SONY",SONY SPORTS TEN 5
-
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/vQ8rgHb/INDIAshare-Ext-Group.jpg" group-title="SONY", StarSports 1 _Tamil 
