@@ -690,6 +690,7 @@ http://103.114.11.37:8081/Star-sports-3/index.m3u8?token=sboxcast
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/vQ8rgHb/INDIAshare-Ext-Group.jpg" group-title="SONY", StarSports Select 1 HD 
 http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sboxcast
+#http://103.114.11.37:8081/Star-select-1/index.m3u8?token=scn#fb:M3U_World_4K
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/vQ8rgHb/INDIAshare-Ext-Group.jpg" group-title="SONY", StarSports Select 2 HD
 http://103.114.11.37:8081/Star-select-2/index.m3u8?token=scn#fb:M3U_World_4K
