@@ -428,7 +428,7 @@ http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sboxcast
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148801.ts
-#http://103.114.11.37:8081/Star-select-2/index.m3u8?token=scn#fb:M3U_World_4K
+
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/65fsWLS1/20240823_024136.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Sony Ten 1
 #KODIPROP:inputstream=inputstream.adaptive
@@ -444,10 +444,10 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
 
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2lJmgA-bjp63oxrB4WA_9QGyYD-vykpSCI5J-2VwYBnJkNMlVBbN3xk5Z5eKQee2wvBWGf97Znj8B5KmnOFHcO759x9-Q3n5MxIoCHG5_e3zVuqogJhrXA1woO7Z5YpkcTqXdx4yoKUi0h-eZMxU64QEMX2wnY8zW1fJ2lcU3gdgaA4BGHGBQdHpvADKL/s1280/PicRetouch_20250305_092253555.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",SONY SPORTS TEN 3
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2lJmgA-bjp63oxrB4WA_9QGyYD-vykpSCI5J-2VwYBnJkNMlVBbN3xk5Z5eKQee2wvBWGf97Znj8B5KmnOFHcO759x9-Q3n5MxIoCHG5_e3zVuqogJhrXA1woO7Z5YpkcTqXdx4yoKUi0h-eZMxU64QEMX2wnY8zW1fJ2lcU3gdgaA4BGHGBQdHpvADKL/s1280/PicRetouch_20250305_092253555.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Sony Ten 3
 http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts#fb:M3U_World_4K
 
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2lJmgA-bjp63oxrB4WA_9QGyYD-vykpSCI5J-2VwYBnJkNMlVBbN3xk5Z5eKQee2wvBWGf97Znj8B5KmnOFHcO759x9-Q3n5MxIoCHG5_e3zVuqogJhrXA1woO7Z5YpkcTqXdx4yoKUi0h-eZMxU64QEMX2wnY8zW1fJ2lcU3gdgaA4BGHGBQdHpvADKL/s1280/PicRetouch_20250305_092253555.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",SONY SPORTS TEN 4
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2lJmgA-bjp63oxrB4WA_9QGyYD-vykpSCI5J-2VwYBnJkNMlVBbN3xk5Z5eKQee2wvBWGf97Znj8B5KmnOFHcO759x9-Q3n5MxIoCHG5_e3zVuqogJhrXA1woO7Z5YpkcTqXdx4yoKUi0h-eZMxU64QEMX2wnY8zW1fJ2lcU3gdgaA4BGHGBQdHpvADKL/s1280/PicRetouch_20250305_092253555.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Sony Ten 4
 http://103.114.11.37:8081/Sony-sports-4/index.m3u8?token=sboxcast
 
 
