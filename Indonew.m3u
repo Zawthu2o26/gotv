@@ -427,7 +427,8 @@ http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sboxcast
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148801.ts
+####https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148801.ts
+http://103.114.11.37:8081/Star-select-2/index.m3u8?token=scn#fb:M3U_World_4K
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/65fsWLS1/20240823_024136.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Sony Ten 1
@@ -652,65 +653,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/T6S375Z339BMDL/7334/inde
 
 #############################$$$$##########
 
-
-
-
-
-
 @@@@@@@@@@@@@@###@@@@@#@######
-
-
-#EXTM3U 
-#EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=1440000,BANDWIDTH=1790000,RESOLUTION=1280x720,FRAME-RATE=25.000,CODECS="avc1.4d401f,mp4a.40.2",CLOSED-CAPTIONS=NONE tracks-v1a1/mono.ts.m3u8
-
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2lJmgA-bjp63oxrB4WA_9QGyYD-vykpSCI5J-2VwYBnJkNMlVBbN3xk5Z5eKQee2wvBWGf97Znj8B5KmnOFHcO759x9-Q3n5MxIoCHG5_e3zVuqogJhrXA1woO7Z5YpkcTqXdx4yoKUi0h-eZMxU64QEMX2wnY8zW1fJ2lcU3gdgaA4BGHGBQdHpvADKL/s1280/PicRetouch_20250305_092253555.png" group-title="SONY",SONY SPORTS TEN 1
-https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2lJmgA-bjp63oxrB4WA_9QGyYD-vykpSCI5J-2VwYBnJkNMlVBbN3xk5Z5eKQee2wvBWGf97Znj8B5KmnOFHcO759x9-Q3n5MxIoCHG5_e3zVuqogJhrXA1woO7Z5YpkcTqXdx4yoKUi0h-eZMxU64QEMX2wnY8zW1fJ2lcU3gdgaA4BGHGBQdHpvADKL/s1280/PicRetouch_20250305_092253555.png" group-title="SONY",SONY SPORTS TEN 2
-https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
-
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2lJmgA-bjp63oxrB4WA_9QGyYD-vykpSCI5J-2VwYBnJkNMlVBbN3xk5Z5eKQee2wvBWGf97Znj8B5KmnOFHcO759x9-Q3n5MxIoCHG5_e3zVuqogJhrXA1woO7Z5YpkcTqXdx4yoKUi0h-eZMxU64QEMX2wnY8zW1fJ2lcU3gdgaA4BGHGBQdHpvADKL/s1280/PicRetouch_20250305_092253555.png" group-title="SONY",SONY SPORTS TEN 3
-http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts#fb:M3U_World_4K
-
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2lJmgA-bjp63oxrB4WA_9QGyYD-vykpSCI5J-2VwYBnJkNMlVBbN3xk5Z5eKQee2wvBWGf97Znj8B5KmnOFHcO759x9-Q3n5MxIoCHG5_e3zVuqogJhrXA1woO7Z5YpkcTqXdx4yoKUi0h-eZMxU64QEMX2wnY8zW1fJ2lcU3gdgaA4BGHGBQdHpvADKL/s1280/PicRetouch_20250305_092253555.png" group-title="SONY",SONY SPORTS TEN 4
-http://103.114.11.37:8081/Sony-sports-4/index.m3u8?token=sboxcast
-
-
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2lJmgA-bjp63oxrB4WA_9QGyYD-vykpSCI5J-2VwYBnJkNMlVBbN3xk5Z5eKQee2wvBWGf97Znj8B5KmnOFHcO759x9-Q3n5MxIoCHG5_e3zVuqogJhrXA1woO7Z5YpkcTqXdx4yoKUi0h-eZMxU64QEMX2wnY8zW1fJ2lcU3gdgaA4BGHGBQdHpvADKL/s1280/PicRetouch_20250305_092253555.png" group-title="SONY",SONY SPORTS TEN 5
-https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/vQ8rgHb/INDIAshare-Ext-Group.jpg" group-title="SONY", StarSports 1 _Tamil 
-http://tv.cloudcdn.me:80/live.ts?channelId=275&uid=19260&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/vQ8rgHb/INDIAshare-Ext-Group.jpg" group-title="SONY", StarSports 1_indie 
-http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sboxcast
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/vQ8rgHb/INDIAshare-Ext-Group.jpg" group-title="SONY", StarSports 2_indie 
-http://103.114.11.37:8081/Star-sports-2/index.m3u8?token=sboxcast
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/vQ8rgHb/INDIAshare-Ext-Group.jpg" group-title="SONY", StarSports 3_indie 
-http://103.114.11.37:8081/Star-sports-3/index.m3u8?token=sboxcast
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/vQ8rgHb/INDIAshare-Ext-Group.jpg" group-title="SONY", StarSports Select 1 HD 
-http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sboxcast
-#http://103.114.11.37:8081/Star-select-1/index.m3u8?token=scn#fb:M3U_World_4K
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/vQ8rgHb/INDIAshare-Ext-Group.jpg" group-title="SONY", StarSports Select 2 HD
-http://103.114.11.37:8081/Star-select-2/index.m3u8?token=scn#fb:M3U_World_4K
-#https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148801.ts
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/vQ8rgHb/INDIAshare-Ext-Group.jpg" group-title="SONY", TEN SPORTS 
-http://103.114.11.37:8081/TEN-SPORTS/index.m3u8?token=sboxcast
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/vQ8rgHb/INDIAshare-Ext-Group.jpg" group-title="SONY", T SPORTS 
-http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox aster 
-
-**************************************************/////*********************************
-
 
 @@@@@@@@@@@@@#####@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 #EXTM3U
@@ -1845,11 +1788,6 @@ https://times-ott-live.akamaized.net/moviesnow_wv_drm/index.mpd
 #EXTINF:-1 tvg-id="Movies Now" tvg-name="Movies Now" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/timesplay/content/common/logos/channel/logos/wthfwe.jpeg" group-title="⭐MOVIES⭐",MOVIES NOW (AIRTEL)
 https://times-live-airtel.vgcdn.net/moviesnow_wv_drm/index.mpd
 
-### ---------------- ROMEDY NOW
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=40f019b86241d23ef075633fd7f1e927:058dec845bd340178a388edd104a015e
-#EXTINF: tvg-id="Romedy Now" tvg-name="Romedy Now" tvg-logo="https://tatalogo.pages.dev/174.png" group-title="⭐MOVIES⭐",ROMEDY NOW
-https://times-ott-live.akamaized.net/romedynow_wv_drm/index.mpd
 
 #========================================================  ====================================================================
 
@@ -2944,26 +2882,22 @@ https://tmaxapp.site/8wirwjs76erftg/skysport3nz7X8xg5fv5.m3u8
 https://tmaxapp.site/8wirwjs76erftg/skysport4nz97xdfg.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sky-sport-5-nz.png" group-title="⭐⭐SPORTS⭐⭐",SKY SPORT 5 NZ (TMAXAPP)
-###https://tmaxapp.site/8wirwjs76erftg/skysport5nz.m3u8
+https://tmaxapp.site/8wirwjs76erftg/skysport5nz.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sky-sport-6-nz.png" group-title="⭐⭐SPORTS⭐⭐",SKY SPORT 6 NZ (TMAXAPP)
 https://tmaxapp.site/8wirwjs76erftg/skysport6nz.m3u8
-https://tmaxapp.site/8wirwjs76erftg/skysport6nz47z58f.m3u8
+#https://tmaxapp.site/8wirwjs76erftg/skysport6nz47z58f.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sky-sport-7-nz.png" group-title="⭐⭐SPORTS⭐⭐",SKY SPORT 7 NZ (TMAXAPP)
-###https://tmaxapp.site/8wirwjs76erftg/skysport7nz.m3u8
+https://tmaxapp.site/8wirwjs76erftg/skysport7nz.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sky-sport-8-nz.png" group-title="⭐⭐SPORTS⭐⭐",SKY SPORT 8 NZ (TMAXAPP)
 ###https://tmaxapp.site/8wirwjs76erftg/skysport8nz.m3u8
 https://tmaxapp.site/8wirwjs76erftg/skysport8nz74xx7da.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sky-sport-9-nz.png" group-title="⭐⭐SPORTS⭐⭐",SKY SPORT 9 NZ (TMAXAPP)
-###https://tmaxapp.site/8wirwjs76erftg/skysport9nz.m3u8
+#https://tmaxapp.site/8wirwjs76erftg/skysport9nz.m3u8
 https://tmaxapp.site/8wirwjs76erftg/skysport9nzcsfgc85v8.m3u8
-
-#========================================================  ====================================================================
-
-#========================================================  ====================================================================
 
 #EXTINF:-1 tvg-logo="https://imglink.cc/cdn/kIiut6WBq0.jpg" group-title="⭐⭐SPORTS⭐⭐",BeIN Sports Xtra
 https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
@@ -2971,10 +2905,11 @@ https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 #EXTINF:-1 tvg-logo="https://imglink.cc/cdn/kIiut6WBq0.jpg" group-title="⭐⭐SPORTS⭐⭐",BeIN Sports Xtra
 https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 
-#======================================================== END LIST ====================================================================
+#========================================================  ====================================================================
+=======================================================  ====================================================================
+====================================================== END LIST ====================================================================
 
-
-#############$$##################################################
+############$$##################################################
 
 #EXTINF:-1 group-title="DOCUMENTRY"tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2yqxpHwbUFO64i1pFTSJpSt7DuUrPQLvwGA&usqp=CAU",001.Travel
 https://ptravelhls.persiana.live/hls/stream.m3u8
@@ -3003,77 +2938,6 @@ https://fl1.moveonjoy.com/Nat_Geo_Wild/index.m3u8
 
 
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@##@@@@#@@@@@@@@@@@@@@
-
-#EXTM3U
-
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigTmG0Z_ak_c9piNbliZKwaXj6BQEIWWJ7mrezls6zwrdtyngaW_bYFONHvflPP9birqWeAl4SjdNHLsoBgBbSiFX31tJBTcvce_e-_1KcVVduPM4xQ21q5uF3_rGQZZt5JDceaPKAqlEFSSJ-NWI55v-IAaOc1M3uyLhlNeqiPo8iUFtoZ1fqQjofRM3S/s320/PicRetouch_20250303_053252384.png" group-title="Indonesia Channels",NET TV
-#EXTVLCOPT:http-user-agent=VLC/3.0.9 LibVLC/3.0.9 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-http://op-group1-swiftservehd-1.dens.tv/h/h223/02.m3u8
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigTmG0Z_ak_c9piNbliZKwaXj6BQEIWWJ7mrezls6zwrdtyngaW_bYFONHvflPP9birqWeAl4SjdNHLsoBgBbSiFX31tJBTcvce_e-_1KcVVduPM4xQ21q5uF3_rGQZZt5JDceaPKAqlEFSSJ-NWI55v-IAaOc1M3uyLhlNeqiPo8iUFtoZ1fqQjofRM3S/s320/PicRetouch_20250303_053252384.png" group-title="Indonesia Channels",NET TV
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6b7bbcf1d511a56e6b3ceda392e4fa33:d1766244d7c1c44efd4c67aafae3ee7b
-https://cempedak-live-cdn.mncnow.id/live/eds/NetTV-HD/sa_dash_vmx/NetTV-HD.mpd
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghZ2AB5BihAsFbdXm62_kYTSTQ7UsCce2GkZwT5V-KAX9_9qRKcp-sC_euQkWk5AOQgeoQgPPSAv_nND2DNmN74Vr3F4RBxMGPNDF1adC64Sq0TsJP5HNC7C_WRlMmjikpt50vvZEC8HR9cREKeSSq8XULluczbyuTHRiGeeAuHhCK0mqmJajRqXgW_1mM/s320/PicRetouch_20250303_053310803.png" group-title="Indonesia Channels",ANTV
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4310edb8b9ffe79abb40bacafa778ec3:aebb7e86d8a336d9a93d3dd8a41153cf
-https://cempedak-live-cdn.mncnow.id/live/eds/ANTV/sa_dash_vmx/ANTV.mpd
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghZ2AB5BihAsFbdXm62_kYTSTQ7UsCce2GkZwT5V-KAX9_9qRKcp-sC_euQkWk5AOQgeoQgPPSAv_nND2DNmN74Vr3F4RBxMGPNDF1adC64Sq0TsJP5HNC7C_WRlMmjikpt50vvZEC8HR9cREKeSSq8XULluczbyuTHRiGeeAuHhCK0mqmJajRqXgW_1mM/s320/PicRetouch_20250303_053310803.png" group-title="Indonesia Channels",ANTV
-#EXTVLCOPT:http-user-agent=VLC/3.0.9 LibVLC/3.0.9 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-https://op-group1-swiftservehd-1.dens.tv/s/s07/01.m3u8
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_1t-8bKNSN_ZALSH6vjUm4BlUTG9IjYv01jTBvI9BSB82TL82cIRTG0raZTk02zUQhbtVJOEohN5fqc04CzrUInjA6gGiW062NMBWvoO-Yj2OY3pfRqlTHJPGGJFDyWjeWt5SHZw0VlXTMgLqYkT9i3mtVZzjNKPsVXLY4q7VO3rB0uvHBgQtinhGxIty/s320/PicRetouch_20250303_053322401.png" group-title="Indonesia Channels",DAAI TV
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=eb7c09e964e89e668266ea31f2710ffa:0a9832e32206fff46674b8210c9b6897
-https://cempedak-live-cdn.mncnow.id/live/eds/DAAITV/sa_dash_vmx/DAAITV.mpd
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhccvpHaxA6tiytc_YDQyBxju3YFqkgVu-vVnthah3Stp1OunXCfDYUIK5KHaqsnJc-Jfy3QD31BxAMmYJC_sUDqPAIcPCzVczEQSKPhvdxeyv0ylIN5Wk6FFIBipxQeOaGLH2XOlbhXscvAiJw9E73F4lvIyFY8IM3EyJjnBebUfFKyu1lw_kLPtmhDygC/s320/PicRetouch_20250303_055126591.png" group-title="Indonesia Channels",RTV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-http://op-group1-swiftservehd-1.dens.tv/h/h10/01.m3u8
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf-wULM53eMbyjxj-m5AavoRLXp_s43L81IWSvLHRskn76Bhyphenhyphen_PQAD5ZTCvor8GLasveGV53HKY3ux2GYX-RDyfaKALUka7IctREP9GVTyzeBVmHoAbm53CvNjCEqSkl_ApYK7BWxpSTeR3nIByv2GkrBLP1K3ZoKJVW3pYMTWvtqR9ioTRU9FogPA71q8/s320/PicRetouch_20250303_053335233.png" group-title="Indonesia Channels",Kompas TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=30384ee5424eab4afdff34d7a59e0ef9:5f3d2f2c194266ae9a28210f8976cbe0
-http://op-group1-swiftservehd-1.dens.tv/h/h234/02.m3u8
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh0rjr4pYpI6_zvjins7owU6o5lbZWFZVVaPGjvw5P-SEwDSYFHHR5NMI9VQJVeNMA7uWxijkMaoQjm4W35Zehc2ZiApXV7-j28ymB0aKfZiEnDYgby5oH0AoEFihwCKCIvgWOCxF4VTXW0YqguF_goTlAUG5UdA0jg0wA3GUPZ1opl8t8ea9BJ9RV79Gd/s320/PicRetouch_20250303_053349300.png" group-title="Indonesia Channels",Metro TV
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4497473c5b978655ce62de7873e04174:6af319f8d82351f8c3b18c9abdfdef4d
-https://cempedak-live-cdn.mncnow.id/live/eds/Metro-TV2/sa_dash_vmx/Metro-TV2.mpd
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFISedFJTjOxAaVHmcahU1cOEsUciQGs_3_xzTjHRiEClwfsxOEIuwqj7UTy6M0YzXHKIqVoJcMs3wag0U09HaX9vV_YWLGHtWnbcmM0wGzQllJriTo56Y1fk3F0npbvuFExUDjjGilVxBWcBo5_paOgFkGGaYc3X6KAQ-jJ0fAJWjWW-SjVmwBsn8jQ7g/s320/PicRetouch_20250303_053401898.png" group-title="Indonesia Channels",TVOne
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=90204c05545f95a262bb0d3ac45de870:0e80f2a19fdf8da476bf695cd9570bb2
-https://cempedak-live-cdn.mncnow.id/live/eds/TVOne-2/sa_dash_vmx/TVOne-2.mpd
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJShHSaRBtAvFBqVfWPRmJBhvFoV4PLnRYz_euc_djL1DQFPgbIOcRJmsC-Zh87EImkfMikIR7kQp6vbX49vFTea25LZCnzR-FVfYs4evutpX-EaUd9mmra9EpgsdWZAiwjp1JHG1zx9DzASkXCmp3JpXQXLAMPnFYH75hGWOrlcc171WffaRf_5CFKsSV/s320/PicRetouch_20250303_053415216.png" group-title="Indonesia Channels",SindoNews
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=26cc3e3343858d3986322f16e10b5823:0ad735e707e1c79bc550efa49f2ea4bd
-https://cempedak-live-cdn.mncnow.id/live/eds/MNCnews-HDD/sa_dash_vmx/MNCnews-HDD.mpd
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-6ziuoOjCk17V7GMefLgMlse984XfFWr9707ThGbPwQft6i6PGzVPQMM1vkyOVN9wLt2C6W_VoCCXvm_quNXO2cgUPTUqEuyDNyh5PjvJLmPPUfnV1WoSiQm3Epklxy8BmdZsOX7-hxvuohiyXUeL-V-75tlToPbbxIfaKDa8gjfv8Gmz-71wawmGS2tj/s320/PicRetouch_20250303_053430151.png" group-title="Indonesia Channels",iNews
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a31cf5136789514b7e12b9cc99307c84:980e54d671ffc2b2f4cf54e75cae0ac2
-https://cempedak-live-cdn.mncnow.id/live/eds/iNewsTV-HDD/sa_dash_vmx/iNewsTV-HDD.mpd
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhITNKi2a9B2nTzqxqWl7IXMbxEfw5tiL-r_0_VvRrGlPcOFq_L8FyvpeKw62mYs5m4VEktg3dBecb8PPpQwc6-TZQbI3TlSF29da1GrO-lGqctVaU5D9u0OWip8bt6_xiFkhGrcISbmog8tN5fvsHnQ51YncrpPnQ_KZtplQQjqCvIi7cRjc_Xiaini2uj/s320/PicRetouch_20250303_053443415.png" group-title="Indonesia Channels",IDX
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fbdbe252e6354b175852d1929c42d848:7a8bb14fcf8fd0b896ab41c29a78aae0
-https://cempedak-live-cdn.mncnow.id/live/eds/IDX/sa_dash_vmx/IDX.mpd
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhb29w5rqcUUKWNTxxknKsO-0UKbXc1Ygk1FyRWFRdA71wmqC_R_oPuq0sJxG25dEZGqg44trrn_Z3AAQuGZXcRKOn1rY4QCeeFfIFMkQ8m1nNb9fT6uAKrw8IhbblHwSVqXKxvCknTFqZBI7dT3-pvsJxGV5vfBM6y2GJXYm-rPlHD1jguSve7_wRTV_SG/s320/PicRetouch_20250303_053457569.png" group-title="Indonesia Channels",TVRI Nasional
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ca65af90adc5e3ddb180e16426bb67da:b6f87a3a128dbd75ead036f596edeae7
-https://cempedak-live-cdn.mncnow.id/live/eds/PemersatuBangsa/sa_dash_vmx/PemersatuBangsa.mpd
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjG-KD35gU6zq-ulwLs2wHuONKj6prmYkvy3nK6INS_K7LdeWyMLkHMqy6GI3KYvkpHnmg76uV2IVUJt-eP6XEAVWkkMw6si5SXY69LATkbmW7NRlv71gKkyNt3Lvpx0shWdvAxsXSbw50c4UVJHNP1Yvg4oLnhlZNSikaKXn_IiAbeHetJlVDRRmHii8mT/s320/PicRetouch_20250303_053514423.png" group-title="Indonesia Channels",Metro Globe Network
-#EXTVLCOPT:http-user-agent=VLC/3.0.9 LibVLC/3.0.9 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-https://edge.medcom.id/live-edge/smil:mgnch.smil/chunklist_w139395680_b2692000_sleng.m3u8
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFaHjHoLtDuF_WvQXXw5RRuKDJ0B_7BbIiEPNhiTtrpxyO6XJzyQGYNW-eCxicyLJneN7EWqxUW8OgF_d092QGgWTBbNmFYFb2C6K2zfsYzjLCnK-ZyGyT2Q1yM2APNzgcF-x31ufJfcd94h61juz4zyw6OiuycafjNQqPM79KtyfTrVpI7jLMI_Imuxh8/s320/PicRetouch_20250303_053618183.png" group-title="Indonesia Channels",CNBC Indonesia
-#EXTVLCOPT:http-user-agent=VLC/3.0.9 LibVLC/3.0.9 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-https://live.cnbcindonesia.com/livecnbc/smil:cnbctv.smil/chunklist_w1230509683_b384000_sleng.m3u8
-
 
 @@@@@###@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 
