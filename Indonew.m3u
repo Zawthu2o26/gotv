@@ -460,6 +460,18 @@ http://103.114.11.37:8081/Sony-sports-4/index.m3u8?token=sboxcast
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
 
+#EXTINF:-1 tvg-id="ONSports.vn@HD" tvg-name="ON Sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/on-sports-35341aea807e6c95f03a.png" tvg-chno="568" channel-id="ONSports.vn@HD" tvg-country="VN" tvg-language="vie" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",ON Sports
+http://antm.dynu.net:14285/rtp/232.84.1.208:9222
+
+#EXTINF:-1 tvg-id="ONSportsPlus.vn@SD" tvg-name="ON Sports+" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/on-sports-plus-f00837652b97be693bfd.png" tvg-chno="569" channel-id="ONSportsPlus.vn@SD" tvg-country="VN" tvg-language="vie" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",ON Sports+
+http://antm.dynu.net:14285/rtp/232.84.1.220:9294
+
+#EXTINF:-1 tvg-id="custom.fueltv" tvg-name="Fuel TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fuel-tv.png" tvg-chno="524" channel-id="custom.fueltv" tvg-country="PT" tvg-language="eng" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Fuel TV
+https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Futbol.tj@SD" tvg-name="Futbol" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/futbol-tv-068fcbdde9.png" tvg-chno="525" channel-id="Futbol.tj@SD" tvg-country="TJ" tvg-language="ukr" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Futbol
+http://185.121.1.163:8083/FootballHD/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/441hHtgZ/20250120_193746.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Bein Sports 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
