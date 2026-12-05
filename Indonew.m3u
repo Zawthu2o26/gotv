@@ -426,6 +426,8 @@ https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148802.ts
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148801.ts
 
+#EXTINF:-1 tvg-id="StarSportsSelect2.in@SD" tvg-name="Star Sports Select 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-sports-select-2.png" tvg-chno="619" channel-id="StarSportsSelect2.in@SD" tvg-country="IN" tvg-language="eng" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Star Sports Select 2
+https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148801.ts
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/65fsWLS1/20240823_024136.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Sony Ten 1
 #KODIPROP:inputstream=inputstream.adaptive
