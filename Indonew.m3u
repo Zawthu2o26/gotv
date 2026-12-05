@@ -312,19 +312,24 @@ http://31.43.191.125:8080/vip4471772705519/d567ed804869/34530
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://31.43.191.125:8080/vip4471772705519/d567ed804869/157329
 
-#EXTINF: -1 tvg-id="" tvg-name="TH: TRUE SPORTS 1" tvg-logo="" group-title="SPORTS",TH: TRUE SPORTS 1
+#EXTINF: -1 tvg-id="" tvg-name="TH: TRUE SPORTS 1" tvg-logo="https://i.postimg.cc/yxX4x3GZ/True-Sport-Logo.png"group-title="SPORTS",TH: TRUE SPORTS 1
 http://31.43.191.125:8080/vip4471772705519/d567ed804869/157333
 
-#EXTINF: -1 tvg-id="" tvg-name="TH: TRUE SPORTS 2" tvg-logo="" group-title="SPORTS",TH: TRUE SPORTS 2
+#EXTINF: -1 tvg-id="" tvg-name="TH: TRUE SPORTS 2" tvg-logo="https://i.postimg.cc/yxX4x3GZ/True-Sport-Logo.png" group-title="SPORTS",TH: TRUE SPORTS 2
 http://31.43.191.125:8080/vip4471772705519/d567ed804869/157332
 
-#EXTINF: -1 tvg-id="" tvg-name="TH: TRUE SPORTS 3" tvg-logo="" group-title="SPORTS",TH: TRUE SPORTS 3
+#EXTINF: -1 tvg-id="" tvg-name="TH: TRUE SPORTS 3" tvg-logo="https://i.postimg.cc/yxX4x3GZ/True-Sport-Logo.png" group-title="SPORTS",TH: TRUE SPORTS 3
 http://31.43.191.125:8080/vip4471772705519/d567ed804869/157331
 
-#EXTINF: -1 tvg-id="" tvg-name="TH: TRUE SPORTS 5" tvg-logo="" group-title="SPORTS",TH: TRUE SPORTS 5
+
+#EXTINF: -1 tvg-id="" tvg-name="TH: TRUE SPORTS 3" tvg-logo="https://i.postimg.cc/yxX4x3GZ/True-Sport-Logo.png" group-title="SPORTS",TH: TRUE SPORTS 4
+http://31.43.191.125:8080/vip4471772705519/d567ed804869/157331
+
+
+#EXTINF: -1 tvg-id="" tvg-name="TH: TRUE SPORTS 5" tvg-logo="https://i.postimg.cc/yxX4x3GZ/True-Sport-Logo.png" group-title="SPORTS",TH: TRUE SPORTS 5
 http://31.43.191.125:8080/vip4471772705519/d567ed804869/157330
 
-#EXTINF: -1 tvg-id="" tvg-name="TH: TRUE SPORTS 7" tvg-logo="" group-title="SPORTS",TH: TRUE SPORTS 7
+#EXTINF: -1 tvg-id="" tvg-name="TH: TRUE SPORTS 7" tvg-logo="https://i.postimg.cc/yxX4x3GZ/True-Sport-Logo.png" group-title="SPORTS",TH: TRUE SPORTS 7
 http://31.43.191.125:8080/vip4471772705519/d567ed804869/157334
 
 
