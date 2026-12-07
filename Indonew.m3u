@@ -334,13 +334,13 @@ http://31.43.191.125:8080/vip4471772705519/d567ed804869/157334
 #EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=1440000,BANDWIDTH=1790000,RESOLUTION=1280x720,FRAME-RATE=25.000,CODECS="avc1.4d401f,mp4a.40.2",CLOSED-CAPTIONS=NONE tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796507107247.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Pl LIVE 1
-https://owrcovcrpy.gpcdn.net/bpk-tv/1707/output/index.m3u8
+http://vca.easy747.com:80/live/0578694/1295K6K/1170917.ts
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796527689206.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Pl LIVE 2
-https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/index.m3u8
+http://steveit4.net:80/live/3D458C361A77/80DD123017CE/1015489.ts
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796527676167.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Pl LIVE 3
-https://owrcovcrpy.gpcdn.net/bpk-tv/1724/output/index.m3u8
+http://vca.easy747.com:80/live/0578694/1295K6K/1034932.ts
 
 #EXTINF:-1 tvg-id="ASpor.tr@SD" tvg-name="A Spor" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/a-spor-537eb67565.png" tvg-chno="436" channel-id="ASpor.tr@SD" tvg-country="TR" tvg-language="tur" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",A Spor
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8
@@ -371,7 +371,7 @@ http://tv.cloudcdn.me:80/live.ts?channelId=278&uid=19260&deviceSn=32DA037ED9210&
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/9258/index.m3u8
+http://vca.easy747.com:80/live/0578694/1295K6K/1404519.ts
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rFKBNjwP/Ptvsportslogo2023.webp" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Sky Sports Football
 #KODIPROP:inputstream=inputstream.adaptive
@@ -424,7 +424,7 @@ http://filex.me:8080/live/03098001921RDB/03098001921RDB/955662.ts
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148801.ts
+https://tvsen7.aynaott.com/ssport2hd/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/67SCpBQ3/Star-Sports3-India.webp" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Star Sports 3
 http://filex.me:8080/live/03098001921RDB/03098001921RDB/846950.ts
@@ -570,13 +570,13 @@ https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+http://vca.easy747.com:80/live/0578694/1295K6K/1034933.ts
 
 #EXTINF:-1 group-title="𝐒𝐩𝐨𝐫𝐭𝐬1" tvg-logo="https://i.postimg.cc/ZRV7W8cV/fancode.png",FANCODE 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+http://168.228.44.241:9998/play/a0dz/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/Lz_AGLm13QancA==/0db3dce1-41f0-4900-8fcc-3983ab4d492d/CPwDEJ0COgUxLjEuOQ==" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1", FUBO NETWORK 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
