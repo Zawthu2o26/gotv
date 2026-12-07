@@ -406,7 +406,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-http://103.114.11.37:8081/Eurosport-HD/index.m3u8?token=sboxcast
+http://filex.me:8080/live/03098001921RDB/03098001921RDB/955665.ts
 
 #EXTINF:0 tvg-country="IN" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Star Sports Khel (1080p)
 http://103.175.73.12:8080/live/151/151_0.m3u8?checkedby:iptvcat.net
@@ -425,6 +425,9 @@ http://filex.me:8080/live/03098001921RDB/03098001921RDB/955662.ts
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148801.ts
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/67SCpBQ3/Star-Sports3-India.webp" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Star Sports 3
+http://filex.me:8080/live/03098001921RDB/03098001921RDB/846950.ts
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ZnzgZCLS/20240823_024321.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Star Sports SL 1
 #KODIPROP:inputstream=inputstream.adaptive
@@ -631,6 +634,9 @@ https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7eea72d6075245a99ee3255603d58853:6848ef60575579bf4d415db1032153ed
 https://qp-pldt-live-grp-13-prod.akamaized.net/out/u/dr_spotv2hd.mpd
+
+#EXTINF:-1 tvg-name="056. Ten Sports" tvg-logo="https://i.postimg.cc/Gp0rBkTj/20260918-111219.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Ten Sports HD
+http://vca.easy747.com:80/live/0578694/1295K6K/63176.ts
 
 
 @@@@@@@@@@####@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
