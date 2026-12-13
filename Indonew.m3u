@@ -243,14 +243,17 @@ https://pepsi4.abntv.live/hls/psp4.m3u8
 #http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4B4X9MGM3M7GS9/6127/index.m3u8
 
 #EXTINF:-1 group-title="SPORTS"tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1-nLI704D5b5uKueXMlAgrXRQO2wxXIqrByz6VDyuPA&s=10",006.LIVE (MYN VOICE)
-http://31.43.191.125:8080/vip4471772705519/d567ed804869/34534
+#http://31.43.191.125:8080/vip4471772705519/d567ed804869/34534
+http://195.128.27.253:2095/jwMEmcuF/mESW15T/813033
 
 
 #EXTINF:-1 group-title="SPORTS"tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1-nLI704D5b5uKueXMlAgrXRQO2wxXIqrByz6VDyuPA&s=10",007.LIVE (MYN VOICE)
-http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/9289/index.m3u8
+#http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/9289/index.m3u8
+http://195.128.27.253:2095/jwMEmcuF/mESW15T/813034
 
 #EXTINF:-1 group-title="SPORTS"tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1-nLI704D5b5uKueXMlAgrXRQO2wxXIqrByz6VDyuPA&s=10",008.LIVE (MYN VOICE)
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4B4X9MGM3M7GS9/6127/index.m3u8
+#http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4B4X9MGM3M7GS9/6127/index.m3u8
+http://195.128.27.253:2095/jwMEmcuF/mESW15T/813035
 
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/vy9kl11700902598.png" group-title="SPORTS", SPORT-TV 1
 http://lite1kh.com:80/190799414865/CDt6HaugYo2jLWl/179120
@@ -266,7 +269,6 @@ http://lite1kh.com:80/190799414865/CDt6HaugYo2jLWl/179126
 
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/ldsp6c1700902696.png" group-title="SPORTS", SPORT-TV 5
 http://lite1kh.com:80/190799414865/CDt6HaugYo2jLWl/179129
-
 
 
 #EXTINF: -1 tvg-logo="https://raw.githubusercontent.com/whs4030/Logo/refs/heads/main/Sport.TV6.png" group-title="SPORTS",  Sport.TV6
@@ -310,7 +312,8 @@ http://195.128.27.253:2095/jwMEmcuF/mESW15T/115757
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115758
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796527676167.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Pl LIVE 3
-http://vca.easy747.com:80/live/0578694/1295K6K/1034932.ts
+#http://vca.easy747.com:80/live/0578694/1295K6K/1034932.ts
+http://195.128.27.253:2095/jwMEmcuF/mESW15T/813033
 
 #EXTINF:-1 tvg-id="ASpor.tr@SD" tvg-name="A Spor" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/a-spor-537eb67565.png" tvg-chno="436" channel-id="ASpor.tr@SD" tvg-country="TR" tvg-language="tur" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",A Spor
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8
