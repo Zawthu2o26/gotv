@@ -394,10 +394,12 @@ http://filex.me:8080/live/03098001921RDB/03098001921RDB/846950.ts
 #http://pic.ktiptv.online:2095/kt3029/29337850/915316
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ZnzgZCLS/20240823_024321.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Star Sports SL 1
-https://mini.allinonereborn.site/ditto1/live.php?id=293&vtoken=&e=.m3u8
+#https://mini.allinonereborn.site/ditto1/live.php?id=293&vtoken=&e=.m3u8
+http://pic.ktiptv.online:2095/kt3029/29337850/905937
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rmczbb8g/20240825_060019.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Star Sports SL 2
-https://mini.allinonereborn.site/ditto1/live.php?id=1439&vtoken=&e=.m3u8
+#https://mini.allinonereborn.site/ditto1/live.php?id=1439&vtoken=&e=.m3u8
+http://pic.ktiptv.online:2095/kt3029/29337850/905938
 
 
 #EXTINF:0 tvg-country="IN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/Star_Sports_Select_logo.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Star Sports Select 1
