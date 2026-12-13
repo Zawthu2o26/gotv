@@ -304,10 +304,10 @@ http://31.43.191.125:8080/vip4471772705519/d567ed804869/157334
 #EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=1440000,BANDWIDTH=1790000,RESOLUTION=1280x720,FRAME-RATE=25.000,CODECS="avc1.4d401f,mp4a.40.2",CLOSED-CAPTIONS=NONE tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796507107247.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Pl LIVE 1
-http://vca.easy747.com:80/live/0578694/1295K6K/1170917.ts
+http://195.128.27.253:2095/jwMEmcuF/mESW15T/115757
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796527689206.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Pl LIVE 2
-http://steveit4.net:80/live/3D458C361A77/80DD123017CE/1015489.ts
+http://195.128.27.253:2095/jwMEmcuF/mESW15T/115758
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796527676167.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Pl LIVE 3
 http://vca.easy747.com:80/live/0578694/1295K6K/1034932.ts
