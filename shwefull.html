@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indo TV Player</title>
+  <style>
+    body { margin: 0; font-family: sans-serif; background: #111; color: #fff; }
+    video { width: 100%; max-height: 45vh; background: #000; }
+    .bar { padding: 8px; background: #1d1d1d; display: flex; gap: 8px; }
+    input { flex: 1; padding: 8px; border-radius: 6px; border: none; }
+    .list { max-height: 50vh; overflow-y: auto; }
+    .ch { padding: 12px; border-bottom: 1px solid #262626; cursor: pointer; }
+    .ch:hover { background: #222; }
+  </style>
+</head>
+<body>
+  <video id="player" controls autoplay playsinline></video>
+  <div class="bar">
+    <input id="search" placeholder="Channel ရှာရန်..." />
+  </div>
+  <div class="list" id="channels"></div>
+
+  <script>
+    const M3U_URL = "https://raw.githubusercontent.com/Zawthu2o26/gotv/refs/heads/main/Indonew.m3u";
+    const player = document.getElementById("player");
+    const listEl = document.getElementById("channels");
+    const searchEl = document.getElementById("search");
+    let channels = [];
+
+    function parseM3U(text) {
+      const lines = text.split(/\r?\n/);
+      const items = [];
+      let currentName = null;
+      for (const line of lines) {
+        const t = line.trim();
+        if (t.startsWith("#EXTINF:")) {
+          currentName = t.split(",").slice(1).join(",").trim() || "Channel";
+        } else if (t && !t.startsWith("#")) {
+          items.push({ name: currentName || "Channel", url: t });
+          currentName = null;
+        }
+      }
+      return items;
+    }
+
+    function render(items) {
+      listEl.innerHTML = "";
+      items.forEach((ch) => {
+        const div = document.createElement("div");
+        div.className = "ch";
+        div.textContent = ch.name;
+        div.onclick = () => {
+          player.src = ch.url;
+          player.play().catch(() => {});
+        };
+        listEl.appendChild(div);
+      });
+    }
+
+    searchEl.addEventListener("input", () => {
+      const q = searchEl.value.toLowerCase();
+      render(channels.filter((c) => c.name.toLowerCase().includes(q)));
+    });
+
+    fetch(M3U_URL)
+      .then((r) => r.text())
+      .then((txt) => {
+        channels = parseM3U(txt);
+        render(channels);
+      })
+      .catch(() => {
+        listEl.innerHTML = "<div class='ch'>Playlist load မရပါ (CORS/Network စစ်ပါ)</div>";
+      });
+  </script>
+</body>
+</html>
