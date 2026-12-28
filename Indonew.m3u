@@ -146,10 +146,10 @@ https://ygncdn.com/live/maharesports/360p/chunks.m3u8
 https://live-stream.dvb.no/hls/stream.m3u8
 
 #EXTINF:-1 group-title="MYANMAR" tvg-logo="https://www.myanmartvchannels.com/channels/fortune.webp",007FORTUNE TV
-#KODIPROP:inputstream=inputstream.adaptive
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36 WebAppManager
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
+#KODIPROP:inputstream.adaptive.license_key=b3a66beda11144dcb3faf62f6d4f9da0:269fd62b6d32921e67920fd4ceff5595
 http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
 
 #EXTINF:-1 group-title="MYANMAR"tvg-logo="https://i.ibb.co/j9Rwp3mF/Screenshot-20261021-085216-Sky-TV.jpg",008.Kalay Tv
