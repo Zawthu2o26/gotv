@@ -113,6 +113,10 @@ https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
 
 #EXTINF:-1 group-title="ONE LiVE"tvg-logo="https://i.postimg.cc/g0q3FZMT/Screenshot-20261217-090546-Cric-Z-TV.jpg",ONE Championship
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 http://pic.ktiptv.online:2095/memetata20199012/88392019/1116842
 
 
@@ -137,14 +141,34 @@ https://ygncdn.com/live/mahar/360p/chunks.m3u8
 https://ygncdn.com/live/maharesports/360p/chunks.m3u8
 #EXTINF:-1 group-title="MYANMAR"tvg-logo="https://www.myanmartvchannels.com/channels/dvb_bg.webp",006.DVB NEW
 https://live-stream.dvb.no/hls/stream.m3u8
+
 #EXTINF:-1 group-title="MYANMAR" tvg-logo="https://www.myanmartvchannels.com/channels/fortune.webp",007FORTUNE TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
+
 #EXTINF:-1 group-title="MYANMAR"tvg-logo="https://i.ibb.co/j9Rwp3mF/Screenshot-20261021-085216-Sky-TV.jpg",008.Kalay Tv
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 https://203.81.84.130/hls/mwd_serie/index.m3u8
 #EXTINF:-1 group-title="MYANMAR"tvg-logo="https://i.ibb.co/V0vGrDLb/Screenshot-20261019-212223-Chrome.jpg",009.GOLDEN 
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 http://203.81.84.130/hls/mwd_document/index.m3u8
+
 #EXTINF:-1 group-title="MYANMAR"tvg-logo="https://i.ibb.co/b5QH1zfC/Screenshot-20261021-093147-Sky-TV.jpg",010.Channel B
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 https://203.81.84.130/hls/mwd_family/index.m3u8
+
 #EXTINF:-1 group-title="MYANMAR"tvg-logo="https://www.myanmartvchannels.com/channels/channelme_bg.webp",011.Me
 https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8
 #EXTINF:-1 group-title="MYANMAR"tvg-logo="https://i.ibb.co/6LxQcvK/Screenshot-20261019-215503-Chrome.jpg",012.FARMER
@@ -168,12 +192,28 @@ https://streammain.myanmartvchannels.com:8443/website-fortune-stream/website-for
 https://mmtvs.exliatycl.online/channel9/stream.m3u8
 #EXTINF:-1 group-title="MYANMAR"tvg-logo="https://www.myanmartvchannels.com/channels/5plus_bg.webp",020.5plus
 https://mrtvott.com/cache/MRTV-NEWS-HD/master.m3u8
+
 #EXTINF:-1 group-title="MYANMAR"tvg-logo="https://i.postimg.cc/fRjVG6vy/Screenshot-20261022-064902-Sky-TV.jpg",021.MWD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 http://203.81.84.130/hls/mwd/index.m3u8
+
 #EXTINF:-1 group-title="MYANMAR"tvg-logo="https://i.postimg.cc/D0vFRw7W/Screenshot-20261022-065443-Sky-TV.jpg",022.MWD _Variety
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 http://203.81.84.130/hls/mwd_variety/index.m3u8
+
 #EXTINF:-1 group-title="MYANMAR"tvg-logo="https://i.postimg.cc/W1h8hQw4/Screenshot-20261203-064942-Sky-TV.jpg",023.MWD_document
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 http://203.81.84.130/hls/mwd_movie/index.m3u8
+
 #EXTINF:-1 group-title="MYANMAR"tvg-logo="https://i.postimg.cc/FKd5km3T/Screenshot-20261129-141438-IPTV-Pro.jpg",023.Uni TV
 https://live.unitvmm.com/live/unitv01/playlist.m3u8
 #EXTINF:-1 group-title="MYANMAR"tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6e/Channel_9_Myanmar_Logo.jpg",024.5plus
@@ -186,7 +226,12 @@ https://mrtvott.com/cache/MRTV-HD/master.m3u8
 https://pplive.comquas.com:5443/LiveApp/streams/CLcBFN71NkF61709008601656.m3u8
 #EXTINF:-1 group-title="MYANMAR" tvg-logo="https://www.mahar.app/_next/image?url=%2Fimage%2Fbanner.png&w=384&q=75",Mahar TV
 https://ygncdn.com/live/mahar/360p/chunks.m3u8
+
 #EXTINF:-1 group-title="MYANMAR" tvg-logo="https://fortlune.com/storage/2024/09/FORT-FIN-2-scaled.jpg", FORTUNE TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
 
 
@@ -251,22 +296,37 @@ http://31.43.191.125:8080/vip4471772705519/d567ed804869/34530
 https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8
 
 #EXTINF: -1 tvg-id="" tvg-name="TH: TRUE SPORTS 2" tvg-logo="https://i.postimg.cc/yxX4x3GZ/True-Sport-Logo.png" group-title="SPORTS",TH: TRUE SPORTS 2
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://31.43.191.125:8080/vip4471772705519/d567ed804869/157332
 
 #EXTINF: -1 tvg-id="" tvg-name="TH: TRUE SPORTS 3" tvg-logo="https://i.postimg.cc/yxX4x3GZ/True-Sport-Logo.png" group-title="SPORTS",TH: TRUE SPORTS 3
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://31.43.191.125:8080/vip4471772705519/d567ed804869/157331
 
 #EXTINF: -1 tvg-id="" tvg-name="TH: TRUE SPORTS 3" tvg-logo="https://i.postimg.cc/yxX4x3GZ/True-Sport-Logo.png" group-title="SPORTS",TH: TRUE SPORTS 4
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd|drmScheme=clearkey&drmLicense=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b
 
 #EXTINF: -1 tvg-id="" tvg-name="TH: TRUE SPORTS 5" tvg-logo="https://i.postimg.cc/yxX4x3GZ/True-Sport-Logo.png" group-title="SPORTS",TH: TRUE SPORTS 5
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://31.43.191.125:8080/vip4471772705519/d567ed804869/157329
 
 #EXTINF: -1 tvg-id="" tvg-name="TH: TRUE SPORTS 3" tvg-logo="https://i.postimg.cc/yxX4x3GZ/True-Sport-Logo.png" group-title="SPORTS",TH: TRUE SPORTS 6
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://31.43.191.125:8080/vip4471772705519/d567ed804869/157328
 
 
 #EXTINF: -1 tvg-id="" tvg-name="TH: TRUE SPORTS 7" tvg-logo="https://i.postimg.cc/yxX4x3GZ/True-Sport-Logo.png" group-title="SPORTS",TH: TRUE SPORTS 7
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://31.43.191.125:8080/vip4471772705519/d567ed804869/157334
 
 
@@ -276,12 +336,21 @@ http://31.43.191.125:8080/vip4471772705519/d567ed804869/157334
 #EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=1440000,BANDWIDTH=1790000,RESOLUTION=1280x720,FRAME-RATE=25.000,CODECS="avc1.4d401f,mp4a.40.2",CLOSED-CAPTIONS=NONE tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796507107247.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Pl LIVE 1
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115757
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796527689206.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Pl LIVE 2
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115758
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796527676167.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Pl LIVE 3
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 #http://vca.easy747.com:80/live/0578694/1295K6K/1034932.ts
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/813033
 
@@ -352,6 +421,9 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1
 http://filex.me:8080/live/03098001921RDB/03098001921RDB/955665.ts
 
 #EXTINF:0 tvg-country="IN" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Star Sports Khel (1080p)
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://103.175.73.12:8080/live/151/151_0.m3u8?checkedby:iptvcat.net
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/DzDHjCJm/20240823_024249.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Star Sports 1
@@ -404,6 +476,9 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
 http://pic.ktiptv.online:2095/kt3029/29337850/511893
 
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2lJmgA-bjp63oxrB4WA_9QGyYD-vykpSCI5J-2VwYBnJkNMlVBbN3xk5Z5eKQee2wvBWGf97Znj8B5KmnOFHcO759x9-Q3n5MxIoCHG5_e3zVuqogJhrXA1woO7Z5YpkcTqXdx4yoKUi0h-eZMxU64QEMX2wnY8zW1fJ2lcU3gdgaA4BGHGBQdHpvADKL/s1280/PicRetouch_20250305_092253555.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Sony Ten 4
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://103.114.11.37:8081/Sony-sports-4/index.m3u8?token=sboxcast
 
 
@@ -424,6 +499,9 @@ http://antm.dynu.net:14285/rtp/232.84.1.220:9294
 https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Futbol.tj@SD" tvg-name="Futbol" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/futbol-tv-068fcbdde9.png" tvg-chno="525" channel-id="Futbol.tj@SD" tvg-country="TJ" tvg-language="ukr" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Futbol
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://185.121.1.163:8083/FootballHD/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/441hHtgZ/20250120_193746.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬1",Bein Sports 1
@@ -622,62 +700,178 @@ http://pic.ktiptv.online:2095/memetata20199012/88392019/1036053
 @@@#@@@@@@@@#@#@@@@@#@@@@@@@@@@@@@@@@@@@@@@@@@@#@@@@@#@####@@@@@##@@@#@@@##@#########@@@@@@@@@@@@@@@@@@@@@@@@@@##@@
 
 #EXTINF:-1 group-title="Thailand" ,Amarin HD TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115297
+
 #EXTINF:-1 group-title="Thailand" tvg-logo="https://logo.m3uassets.com/monoplus.png" ,Mono Plus HD TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115608
+
 #EXTINF:-1 group-title="Thailand" tvg-id="206:trueasianseries.th" ,Asian Series HD TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115612
+
 #EXTINF:-1 group-title="Thailand" ,ASTRO SUPERSPORTS 1 HD TH MY
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115615
+
 #EXTINF:-1 group-title="Thailand" ,ASTV News HD TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/38202
+
 #EXTINF:-1 group-title="Thailand" tvg-logo="https://logo.m3uassets.com/axn.png" tvg-id="axn.th" ,AXN HD TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115619
+
 #EXTINF:-1 group-title="Thailand" tvg-logo="https://logo.m3uassets.com/axn.png" tvg-id="axn.th" ,AXN TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115620
+
 #EXTINF:-1 group-title="Thailand" ,Asian More HD (Truevision) TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/563002
+
 #EXTINF:-1 group-title="Thailand" ,Black Cinema (Sling) TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/563014
+
 #EXTINF:-1 group-title="Thailand" tvg-logo="https://logo.m3uassets.com/bbcearth.png" tvg-id="206:bbcearth.th" ,BBC Earth HD TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115621
+
 #EXTINF:-1 group-title="Thailand" tvg-logo="https://logo.m3uassets.com/bbclifestyle.png" tvg-id="206:bbclife.th" ,BBC Lifestyle HD TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115626
+
 #EXTINF:-1 group-title="Thailand" tvg-logo="://logo.m3uassets.com/blueantentertainment.png" tvg-id="ROCK X STREAM" ,ROCK X STREAM
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115628
+
 #EXTINF:-1 group-title="Thailand" tvg-logo="://logo.m3uassets.com/blueantentertainment.png" tvg-id="ROCK ENTERTEINMENT" ,ROCK enterteinment
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115629
+
 #EXTINF:-1 group-title="Thailand" tvg-logo="https://logo.m3uassets.com/celestialclassicmovies.png" tvg-id="celestialclassicmovies.th" ,Celestial Classic Movies TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115635
+
 #EXTINF:-1 group-title="Thailand" ,Celestial Classic Movies [Thai-ENG] TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115636
+
 #EXTINF:-1 group-title="Thailand" tvg-id="ch8.th" ,Ch8 TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115341
+
 #EXTINF:-1 group-title="Thailand" tvg-logo="https://logo.m3uassets.com/cinemax.png" tvg-id="cinemax.th" ,CINEMAX HD TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/116078
+
 #EXTINF:-1 group-title="Thailand" tvg-logo="https://logo.m3uassets.com/cinemax.png" tvg-id="cinemax.th" ,Cinemax TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115646
+
 #EXTINF:-1 group-title="Thailand" tvg-logo="https://logo.m3uassets.com/cinemax.png" tvg-id="cinemax.th" ,CINEMAX TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/116079
+
 #EXTINF:-1 group-title="Thailand" tvg-logo="https://logo.m3uassets.com/crimeinvestigation.png" ,Crime & Investigation TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115649
+
 #EXTINF:-1 group-title="Thailand" ,CCTV 5+ Sport HD (CN) TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/563008
+
 #EXTINF:-1 group-title="Thailand" ,Chinese More HD (Truevision) TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/563004
+
 #EXTINF:-1 group-title="Thailand" ,Chinese More (Truevision) TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/563005
+
 #EXTINF:-1 group-title="Thailand" ,Discovery Asia HD TH [Thai-ENG]
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115650
+
 #EXTINF:-1 group-title="Thailand" ,Discovery HD TH [Thai-ENG]
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115652
+
 #EXTINF:-1 group-title="Thailand" ,Dreamworks HD (Truevision) TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/563011
+
 #EXTINF:-1 group-title="Thailand" ,Dreamsworks (Truevision) TH
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/563012
+
 #EXTINF:-1 group-title="Thailand" ,Explore Life TH [Thai]
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115659
+
 #EXTINF:-1 group-title="Thailand" ,Explore Science HD TH [Thai]
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115660
 #EXTINF:-1 group-title="Thailand" tvg-logo="https://logo.m3uassets.com/impactwrestling.png" ,Impact Wrestling HD TH
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115663
