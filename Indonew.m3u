@@ -24,20 +24,6 @@
 
 ===========================================================================================================
 
-
-
-#https://12537-stream-ip-tv.xyz/epg/general/guide.xml.gz, https://weareblahs.github.io/epg/mytv.xml, https://iptv-org.github.io/epg/guides/en/mncvision.id.xml, https://iptv-org.github.io/epg/guides/id/transvision.co.id.xml, https://iptv-org.github.io/epg/guides/id/vidio.com.xml, https://macan.tv/xmltv.php?username=epg&password=epg" refresh="3600"
-#https://rebrand.ly/epgrepublictv1 , https://raw.githubusercontent.com/AqFad2811/epg/main/epg.xml" refresh="3600"
-
-
-#EXTM3U url-tvg="https://www.bevy.be/bevyfiles/indonesia.xml"
-#EXTM3U url-tvg="https://www.bevy.be/bevyfiles/indonesiapremium1.xml"
-#EXTM3U url-tvg="https://www.bevy.be/bevyfiles/indonesiapremium2.xml"
-#EXTM3U url-tvg="https://www.bevy.be/bevyfiles/indonesiapremium3.xml"
-#EXTM3U url-tvg="https://www.bevy.be/bevyfiles/indonesiapremium4.xml"
-
-#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/ja/tvguide.myjcom.jp.xml,https://iptv-org.github.io/epg/guides/en/epg.i-cable.com.xml"
-
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/id-en/mncvision.id.epg.xml" refresh="3600"
 #EXTM3U x-url-tvg="https://iptv-org.github.io/epg/guides/id-en/mncvision.id.epg.xml"
 
@@ -80,26 +66,12 @@
 
 #EXTM3U url-tvg="http://aptv.my.id:8080/xmltv.php?username=mvstreams&password=epg&type=m3u_plus&output=hls"
 
-#EXTM3U url-tvg="http://epg.greatiptv.cc/iptv.xml.gz"
-#EXTM3U url-tvg="http://onetv.click/schedule/epg.xml" 
-#EXTM3U url-tvg="http://i.mjh.nz/nzau/epg.xml.gz"
-#EXTM3U url-tvg="http://keereeboon.streaming-fast.com/TIVIMATE/guide.xml"
-#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/astro.com.my.guide.xml"
-#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/tvtv.us.guide.xml"
-#EXTM3U url-tvg="https://raw.githubusercontent.com/weareblahs/epg/master/astro.xml" 
-{#EXTM3U url-tvg="https://bit.ly/aqfadtvepg"}
-{#EXTM3U url-tvg="https://epg.ninja/epg/MISC/AUSoptus.xml"}
-{3680de59582949ec9ba83a9ca0754997} drm
-
 https://thefirefox12537.github.io/streams/epg/guide.xml.gz
 
 LoGo >> https://bit.ly/KiTV_LoGo
 
 
 ===========================================================================================================
-
-
-
 
 #EXTM3U
 #EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=1440000,BANDWIDTH=1790000,RESOLUTION=1280x720,FRAME-RATE=25.000,CODECS="avc1.4d401f,mp4a.40.2",CLOSED-CAPTIONS=NONE tracks-v1a1/mono.ts.m3u8
@@ -1069,31 +1041,6 @@ http://195.128.27.253:2095/jwMEmcuF/mESW15T/115826
 
 
 
-#EXTINF:-1 group-title="Hub Premier sports" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/tv-logos-main/Hub%20Premier/HubPremier02.png" tvg-id="248:hubpremier2.sg" ,HubPremier 4K UHD FHD SG [Only On 4K Devices]
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/348096
-#EXTINF:-1 group-title="Hub Premier sports" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/tv-logos-main/Hub%20Premier/HubPremier01.png" tvg-id="248:hubpremier1.sg" ,HubPremier 1 FHD SG
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/1309855
-#EXTINF:-1 group-title="Hub Premier sports" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/tv-logos-main/Hub%20Premier/HubPremier02.png" tvg-id="248:hubpremier2.sg" ,HubPremier 2 FHD SG
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/1309856
-#EXTINF:-1 group-title="Hub Premier sports" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/tv-logos-main/Hub%20Premier/HubPremier03.png" tvg-id="248:hubpremier3.sg" ,HubPremier 3 FHD SG
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/1309857
-#EXTINF:-1 group-title="Hub Premier sports" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/tv-logos-main/Hub%20Premier/HubPremier04.png" tvg-id="248:hubpremier4.sg" ,HubPremier 4 FHD SG
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/1309858
-#EXTINF:-1 group-title="Hub Premier sports" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/tv-logos-main/Hub%20Premier/HubPremier05.png" tvg-id="hubpremier5.sg" ,HubPremier 5 FHD SG
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/1309859
-#EXTINF:-1 group-title="Hub Premier sports" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/tv-logos-main/Hub%20Premier/HubPremier06.png" tvg-id="hubpremier6.sg" ,HubPremier 6 FHD SG
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/1309860
-#EXTINF:-1 group-title="Hub Premier sports" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/tv-logos-main/Hub%20Premier/HubPremier07.png" tvg-id="248:hubpremier7.sg" ,HubPremier 7 FHD SG
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/1309861
-#EXTINF:-1 group-title="Hub Premier sports" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/tv-logos-main/Hub%20Premier/HubPremier08.png" tvg-id="hubpremier8.sg" ,HubPremier 8 FHD SG
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/1309862
-#EXTINF:-1 group-title="Hub Premier sports" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/tv-logos-main/Hub%20Premier/HubPremier09.png" ,HubPremier 9 FHD SG
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/1309863
-#EXTINF:-1 group-title="Hub Premier sports" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/tv-logos-main/Hub%20Premier/HubPremier10.png" ,HubPremier 10 FHD SG
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/1309864
-#EXTINF:-1 group-title="Hub Premier sports" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/tv-logos-main/Hub%20Premier/HubPremier11.png" ,HubPremier 11 FHD SG
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/1309865
-
 
 #EXTINF:-1 group-title="NOW SPORT " tvg-logo="https://lo1.in/ppvs/nowhk.png" ,NOW HK PREMIER SPORTS 01
 http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/164320
@@ -1171,62 +1118,6 @@ http://195.128.27.253:2095/jwMEmcuF/mESW15T/865638
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/865637
 #EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-arena-icon-uk.png" tvg-id="105:skysportsarena.uk" ,Sky Sports Arena UK
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/127992
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-arena-icon-uk.png" tvg-id="105:skysportsarena.uk" ,Sky Sports Arena HD UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/11656
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-arena-icon-uk.png" tvg-id="105:skysportsarena.uk" ,Sky Sports Arena FHD UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/11655
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-action-icon-uk.png" tvg-id="105:skysportsaction.uk" ,Sky Sports Action UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/127993
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-action-icon-uk.png" tvg-id="105:skysportsaction.uk" ,Sky Sports Action HD UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/35621
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-action-icon-uk.png" tvg-id="105:skysportsaction.uk" ,Sky Sports Action FHD UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/37071
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-nfl-icon-uk.png" tvg-id="skysportsnfl.uk" ,Sky Sports NFL HD UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/85893
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-nfl-icon-uk.png" tvg-id="skysportsnfl.uk" ,Sky Sports NFL FHD UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/2113470
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-mix-icon-uk.png" tvg-id="105:skysportsmix.uk" ,Sky Sports Mix UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/127986
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-mix-icon-uk.png" tvg-id="105:skysportsmix.uk" ,Sky Sports Mix HD UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/24462
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-mix-icon-uk.png" tvg-id="105:skysportsmix.uk" ,Sky Sports Mix FHD UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/8336
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-plus-icon-uk.png" tvg-id="105:skysportsplus.uk" ,Sky Sports+ UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/2113471
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-plus-icon-uk.png" tvg-id="105:skysportsplus.uk" ,Sky Sports+ HD UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/2113472
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logos.mypanel.one/NordiconeExclusive/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-plus-icon-uk.png" tvg-id="105:skysportsplus.uk" ,Sky Sports+ FHD UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/959940
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-racing-icon-uk.png" tvg-id="105:skysportsracing.uk" ,Sky Sports Racing UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/1451625
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-racing-icon-uk.png" tvg-id="105:skysportsracing.uk" ,Sky Sports Racing HD UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/37959
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-racing-icon-uk.png" tvg-id="105:skysportsracing.uk" ,Sky Sports Racing FHD UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/39793
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-news-icon-uk.png" tvg-id="105:skysportsnews.uk" ,Sky Sports News UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/24463
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-news-icon-uk.png" tvg-id="105:skysportsnews.uk" ,Sky Sports News HD UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/18362
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-news-icon-uk.png" tvg-id="105:skysportsnews.uk" ,Sky Sports News FHD UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/1434780
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-box-office-icon-uk.png" tvg-id="105:skysportsboxoffice.uk" ,Sky Sport Box Office UK [Live During Events Only]
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/1451628
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-box-office-icon-uk.png" tvg-id="105:skysportsboxoffice.uk" ,Sky Sport Box Office HD UK [Live During Events Only]
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/353478
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-box-office-icon-uk.png" tvg-id="105:skysportsboxoffice.uk" ,Sky Sport Box Office FHD UK [Live During Events Only]
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/353477
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-premier-league-icon-uk.png" tvg-id="105:skysportspremiereleague.uk" ,Sky Sports Premier League UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/127985
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-premier-league-icon-uk.png" tvg-id="105:skysportspremiereleague.uk" ,Sky Sports Premier League HD UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/9807
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-premier-league-icon-uk.png" tvg-id="105:skysportspremiereleague.uk" ,Sky Sports Premier League FHD UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/37069
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-football-icon-uk.png" tvg-id="105:skysportsfootball.uk" ,Sky Sports Football UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/127989
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-football-icon-uk.png" tvg-id="105:skysportsfootball.uk" ,Sky Sports Football HD UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/11659
-#EXTINF:-1 group-title="SKY Sports" tvg-logo="https://logo.mypanel.one/tv-logos-main/tv-logos-main/countries/united-kingdom/sky-sports-football-icon-uk.png" tvg-id="105:skysportsfootball.uk" ,Sky Sports Football FHD UK
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/11658
 
 
 
@@ -1565,66 +1456,6 @@ http://103.185.24.134:3001/STAR-MOVIES-SEL-HD/tracks-v1a1/mono.m3u8
 
 #========================================================  ====================================================================
 
-#EXTINF:-1 tvg-id="" tvg-name="5tar Max" tvg-logo="" group-title="⭐MOVIES⭐",5tar Max
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/97.ts
-#EXTINF:-1 tvg-id="" tvg-name="ActionMax" tvg-logo="" group-title="⭐MOVIES⭐",ActionMax
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/98.ts
-#EXTINF:-1 tvg-id="" tvg-name="Cinemax" tvg-logo="" group-title="⭐MOVIES⭐",Cinemax
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/99.ts
-#EXTINF:-1 tvg-id="" tvg-name="MoreMax" tvg-logo="" group-title="⭐MOVIES⭐",MoreMax
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/107.ts
-#EXTINF:-1 tvg-id="" tvg-name="MovieMax" tvg-logo="" group-title="⭐MOVIES⭐",MovieMax
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/108.ts
-#EXTINF:-1 tvg-id="" tvg-name="OuterMax" tvg-logo="" group-title="⭐MOVIES⭐",OuterMax
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/109.ts
-#EXTINF:-1 tvg-id="" tvg-name="TrillerMax" tvg-logo="" group-title="⭐MOVIES⭐",TrillerMax
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/126.ts
-#EXTINF:-1 tvg-id="" tvg-name="HBO 2 HD" tvg-logo="" group-title="⭐MOVIES⭐",HBO 2 HD
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/100.ts
-#EXTINF:-1 tvg-id="" tvg-name="HBO Comedy HD" tvg-logo="" group-title="⭐MOVIES⭐",HBO Comedy HD
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/101.ts
-#EXTINF:-1 tvg-id="" tvg-name="HBO Family HD" tvg-logo="" group-title="⭐MOVIES⭐",HBO Family HD
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/102.ts
-#EXTINF:-1 tvg-id="" tvg-name="HBO HD East" tvg-logo="" group-title="⭐MOVIES⭐",HBO HD East
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/103.ts
-#EXTINF:-1 tvg-id="" tvg-name="HBO HD Weast" tvg-logo="" group-title="⭐MOVIES⭐",HBO HD Weast
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/104.ts
-#EXTINF:-1 tvg-id="" tvg-name="HBO Latino" tvg-logo="" group-title="⭐MOVIES⭐",HBO Latino
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/105.ts
-#EXTINF:-1 tvg-id="" tvg-name="HBO Zone HD" tvg-logo="" group-title="⭐MOVIES⭐",HBO Zone HD
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/106.ts
-#EXTINF:-1 tvg-id="" tvg-name="Showtime 2 HD" tvg-logo="" group-title="⭐MOVIES⭐",Showtime 2 HD
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/111.ts
-#EXTINF:-1 tvg-id="" tvg-name="Showtime Bet" tvg-logo="" group-title="⭐MOVIES⭐",Showtime Bet
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/112.ts
-#EXTINF:-1 tvg-id="" tvg-name="Showtime Extreme" tvg-logo="" group-title="⭐MOVIES⭐",Showtime Extreme
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/113.ts
-#EXTINF:-1 tvg-id="" tvg-name="Showtime Family Zone" tvg-logo="" group-title="⭐MOVIES⭐",Showtime Family Zone
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/114.ts
-#EXTINF:-1 tvg-id="" tvg-name="Showtime HD" tvg-logo="" group-title="⭐MOVIES⭐",Showtime HD
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/115.ts
-#EXTINF:-1 tvg-id="" tvg-name="Showtime HD West" tvg-logo="" group-title="⭐MOVIES⭐",Showtime HD West
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/116.ts
-#EXTINF:-1 tvg-id="" tvg-name="Showtime Nex" tvg-logo="" group-title="⭐MOVIES⭐",Showtime Nex
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/117.ts
-#EXTINF:-1 tvg-id="" tvg-name="Showtime Show Case" tvg-logo="" group-title="⭐MOVIES⭐",Showtime Show Case
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/118.ts
-#EXTINF:-1 tvg-id="" tvg-name="Showtime Women" tvg-logo="" group-title="⭐MOVIES⭐",Showtime Women
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/119.ts
-#EXTINF:-1 tvg-id="" tvg-name="Starz East" tvg-logo="" group-title="⭐MOVIES⭐",Starz East
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/120.ts
-#EXTINF:-1 tvg-id="" tvg-name="Starz Encore" tvg-logo="" group-title="⭐MOVIES⭐",Starz Encore
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/121.ts
-#EXTINF:-1 tvg-id="" tvg-name="Starz Encore Action" tvg-logo="" group-title="⭐MOVIES⭐",Starz Encore Action
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/122.ts
-#EXTINF:-1 tvg-id="" tvg-name="Starz Encore Black" tvg-logo="" group-title="⭐MOVIES⭐",Starz Encore Black
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/123.ts
-#EXTINF:-1 tvg-id="" tvg-name="Starz Encore Wester" tvg-logo="" group-title="⭐MOVIES⭐",Starz Encore Wester
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/124.ts
-#EXTINF:-1 tvg-id="" tvg-name="Starz Weast" tvg-logo="" group-title="⭐MOVIES⭐",Starz Weast
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/125.ts
-#EXTINF:-1 tvg-id="" tvg-name="ScreenPix" tvg-logo="" group-title="⭐MOVIES⭐",ScreenPix
-http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/110.ts
 
 #======================================================== EPIX ====================================================================
 
@@ -1673,16 +1504,6 @@ https://livebytsctbu.vtvprime.vn/mean/HC/manifest.mpd
 
 #======================================================== OTTERA TV ====================================================================
 
-#EXTINF:-1 tvg-id="24.7.Dummy.us" tvg-logo="https://lge-static.ottera.tv/prod/lge/linear_channel/logo/1600x400/lg1film_epg_white_2_0.png" group-title="⭐MOVIES⭐",LG 1 FILM
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=15465
-#EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/lge/linear_channel/anamorphic-logo/400x200/lg1action_epg_logo_400x200.png" group-title="⭐MOVIES⭐",LG 1: ACTION
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=16714
-#EXTINF:-1 tvg-id="24.7.Dummy.us" tvg-logo="https://lge-static.ottera.tv/prod/lge/linear_channel/logo/1600x400/lg1spt_epg_white.png" group-title="⭐MOVIES⭐",LG 1 SPOTLIGHT
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=13959
-#EXTINF:-1 tvg-id="24.7.Dummy.us" tvg-logo="https://lge-static.ottera.tv/prod/lge/linear_channel/logo/1600x400/lg1_800x200_white.png" group-title="⭐MOVIES⭐",LG 1
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=10957
-#EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/lge/linear_channel/anamorphic-logo/400x200/lg1_400x200_white_1.png" group-title="⭐MOVIES⭐",LG 1 +1
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=11874
 
 #========================================================  ====================================================================
 
@@ -1692,19 +1513,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=11874
 https://unipluslivedash.akamaized.net/universalpremiert0/manifest.mpd
 
 #========================================================  ====================================================================
-
-#EXTINF:-1 tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/sony/channels/EN_LG_FAST_ActionHits_ChannelLogo_Horizontal.png" group-title="⭐MOVIES⭐",Sony One | Action HITS
-https://89514e758f814907be6d14bbc0aa66b7.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-800-UK-SONYONEACTIONHITS-LG_UK/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/sony/channels/EN_LG_FAST_ComedyHits_ChannelLogo_Horizontal.png" group-title="⭐MOVIES⭐",Sony One | Comedy HITS
-https://9f8e2ffcd87f4c469be7194e48f84874.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-802-UK-SONYONECOMEDYHITS-LG_UK/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/sony/channels/EN_LG_FAST_ComedyTV_ChannelLogo_Horizontal.png" group-title="⭐MOVIES⭐",Sony One | Comedy TV
-https://ec613694ee5049d3b8f30913b619662e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-804-UK-SONYONECOMEDYTV-LG_UK/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/sony/channels/En_LG_FAST_DragonsDen_ChannelLogo_Horizontal.png" group-title="⭐MOVIES⭐",Sony One | Dragons' Den
-https://5dae1f2dfec54d8f9992b7d2ac0bc627.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-810-UK-SONYONEDRAGONSDEN-LG_UK/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/sony/channels/EN_LG_FAST_Faves_ChannelLogo_Horizontal.png" group-title="⭐MOVIES⭐",Sony One | FAVES
-https://8a4805800dac428ebbf1d3cde0cdcf87.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-806-UK-SONYONEFAVES-LG_UK/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/sony/channels/EN_LG_FAST_ThrillerTV_ChannelLogo_Horizontal.png" group-title="⭐MOVIES⭐",Sony One | Thriller TV
-https://52aad07d9d4f4d479d9b27e08ddf9e8b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-808-UK-SONYONETHRILLERTV-LG_UK/playlist.m3u8
 
 #========================================================  ====================================================================
 
@@ -1718,18 +1526,7 @@ https://webtvstream.bhtelecom.ba/star_movies.m3u8
 
 #======================================================== SKYGO ====================================================================
 
-#EXTINF:-1 tvg-id="" tvg-logo="http://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch113_170_122" group-title="⭐MOVIES⭐",ASIAN BOX
-https://cdn4.skygo.mn/live/disk1/AsianBOX/HLSv3-FTA/AsianBOX.m3u8
-https://cdn3.skygo.mn/live/disk1/AsianBOX/HLSv3-FTA/AsianBOX.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/z4rYe8p.png" tvg-id="Moviebox.mn@SD" group-title="⭐MOVIES⭐",MOVIEBOX
-https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8
-#EXTINF:-1 tvg-logo="https://www.mnbctv.mn/upload/images/tv/Cinema_Hd1.jpg" tvg-id="Cinema.mn@SD" group-title="⭐MOVIES⭐",CINEMA
-https://cdn4.skygo.mn/live/disk1/CinemaTV/HLSv3-FTA/CinemaTV.m3u8
 
-#========================================================  ====================================================================
-
-#EXTINF:-1 tvg-id="STAR_CINEMA" tvg-name="Star Cinema" tvg-logo="" group-title="⭐MOVIES⭐",Star Cinema
-https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=6743dbc3fb7aa20b270802ff&AV_CHANNEL_NAME=Starmedia&AV_CONTENT_LANGUAGE=en&AV_CONTENT_RATING=
 
 #======================================================== TIME OTT ====================================================================
 ### ---------------- MN+
@@ -1861,8 +1658,11 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/VCQ4ADX96VH4G8PY7URBWRQU
 #EXTINF:-1 group-title="⭐MOVIES⭐" tvg-logo="http://epg.one/img2/8782.png",Z!Thriller HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/VCQ4ADX96VH4G8PY7URBWRQU/31693/index.m3u8
 
-#======================================================== END LIST ====================================================================
-========================================================================
+
+
+
+
+
 🔸🔸 Collected by @mimipipi22 menampilkan playlist >>> ⭐⭐SPORTS⭐⭐
 //========================================================================
 
@@ -2719,11 +2519,8 @@ https://shahid-sports-5-enc.edgenextcdn.net/out/v1/ae00715d1c2c4432852b44a254c04
 
 
 #======================================================== RUTUBE ====================================================================
-
 #EXTM3U 
 #EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=1440000,BANDWIDTH=1790000,RESOLUTION=1280x720,FRAME-RATE=25.000,CODECS="avc1.4d401f,mp4a.40.2",CLOSED-CAPTIONS=NONE tracks-v1a1/mono.ts.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gdwDYcl.png" group-title="⭐⭐SPORTS⭐⭐",SKY SPORT PREMIER LEAGUE HD (RUTUBE)
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=fdwVAdW4mvcVhTjZJv_l9A&e=2074182388&scheme=https
 
@@ -2762,124 +2559,6 @@ https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8?s=4M
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/afc3073ec3efc6cb70c88ce6acaf4344/index.m3u8?s=pfeo4HcBzAcfB5WnFQ6uHg&e=2090535634&scheme=https
 
-#======================================================== TMAXAPP ====================================================================
-
-#EXTINF:-1 tvg-name="USA NETWORK" tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",USA NETWORK (TMAXAPP)
-https://tmaxapp.site/8wirwjs76erftg/usanetwork.m3u8
-
-#EXTINF:-1 tvg-name="USA NETWORK" tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",DAZN SPORTS (TMAXAPP)
-https://tmaxapp.site/8wirwjs76erftg/dazn1de.m3u8
-
-#EXTINF:-1 tvg-name="CBS Sports" tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",CBS Sports (TMAXAPP)
-https://tmaxapp.site/8wirwjs76erftg/cbsnet.m3u8
-
-#EXTINF:-1 tvg-name="Ligue1+" tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",Ligue1+ (TMAXAPP)
-https://tmaxapp.site/ligue6sc6/ligue1.m3u8
-
-#EXTINF:-1 tvg-name="beIN Sports TR" tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",beIN Sports 1 TR (TMAXAPP)
-https://tmaxapp.site/8wirwjs76erftg/beinsports1tr.m3u8
-
-#EXTINF:-1 tvg-name="beIN Sports TR" tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",beIN Sports 2 TR (TMAXAPP)
-https://tmaxapp.site/8wirwjs76erftg/beinsports2tr.m3u8
-
-#EXTINF:-1 tvg-name="FOX SOCCER" tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",FOX SOCCER (TMAXAPP)
-https://tmaxapp.site/8wirwjs76erftg/foxsoccer.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",SPORT TV (TMAXAPP)
-https://tmaxapp.site/pt658svs/sporttv.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",SPORT TV 1 (TMAXAPP)
-https://tmaxapp.site/pt658svs/sporttv1.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",SPORT TV 2 (TMAXAPP)
-https://tmaxapp.site/pt658svs/sporttv2.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",SPORT TV 5 (TMAXAPP)
-https://tmaxapp.site/pt658svs/sporttv5.m3u8
-
-#EXTINF:-1 tvg-name="Sport TV 6" tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",SPORT TV 6 (TMAXAPP)
-https://tmaxapp.site/pt658svs/sporttv6.m3u8
-
-#EXTINF:-1 tvg-name="Sky Sports Football" tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",Sky Sports Football (TMAXAPP)
-https://tmaxapp.site/8wirwjs76erftg/skysportsfootball.m3u8
-
-#EXTINF:-1 tvg-name="Sky Sports Golf" tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",Sky Sports Golf (TMAXAPP)
-https://tmaxapp.site/8wirwjs76erftg/skysportsgolf.m3u8
-
-#EXTINF:-1 tvg-name="Sky Sports Tennis" tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",Sky Sports Tennis (TMAXAPP)
-https://tmaxapp.site/8wirwjs76erftg/skysportstennis.m3u8
-
-#EXTINF:-1 tvg-name="Sky Sports Racing" tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",Sky Sports Racing (TMAXAPP)
-https://tmaxapp.site/8wirwjs76erftg/skysportsracing.m3u8
-
-#EXTINF:-1 tvg-name="Sky Sports+" tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",Sky Sports+ (TMAXAPP)
-https://tmaxapp.site/sky95sdfas/sky1.m3u8
-
-#EXTINF:-1 tvg-name="Thmanyah" tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",Thmanyah 1 (TMAXAPP)
-https://tmaxapp.site/ligue6sc6/thmanyah1.m3u8
-
-#EXTINF:-1 tvg-name="Thmanyah" tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",Thmanyah 2 (TMAXAPP)
-https://tmaxapp.site/ligue6sc6/thmanyah2.m3u8
-
-#EXTINF:-1 tvg-name="Thmanyah" tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",Thmanyah 3 (TMAXAPP)
-https://tmaxapp.site/ligue6sc6/thmanyah3.m3u8
-
-#EXTINF:-1 tvg-name="Sky Bundesliga" tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",Sky Bundesliga (TMAXAPP)
-https://tmaxapp.site/ligue6sc6/skybundesliga1.m3u8
-
-
-#======================================================== TMAXAPP ====================================================================
-
-#EXTINF:-1 tvg-logo="" group-title="⭐⭐SPORTS⭐⭐",SKY SPORT PL
-https://tmaxapp.site/8wirwjs76erftg/skysportspl.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sky-sport-1-nz.png" group-title="⭐⭐SPORTS⭐⭐",SKY SPORT 1 NZ (TMAXAPP)
-http://45.12.32.190:8080/UK-SkySport1NZ/video.m3u8
-###https://tmaxapp.site/8wirwjs76erftg/skysport1nz.m3u8
-https://tmaxapp.site/8wirwjs76erftg/skysport1nz15866.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sky-sport-2-nz.png" group-title="⭐⭐SPORTS⭐⭐",SKY SPORT 2 NZ (TMAXAPP)
-http://45.12.32.190:8080/UK-SkySport2NZ/video.m3u8
-###https://tmaxapp.site/8wirwjs76erftg/skysport2nz.m3u8
-https://tmaxapp.site/8wirwjs76erftg/skysport2nzf5az.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sky-sport-3-nz.png" group-title="⭐⭐SPORTS⭐⭐",SKY SPORT 3 NZ (TMAXAPP)
-http://45.12.32.190:8080/UK-SkySport3NZ/video.m3u8
-###https://tmaxapp.site/8wirwjs76erftg/skysport3nz.m3u8
-https://tmaxapp.site/8wirwjs76erftg/skysport3nz7X8xg5fv5.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sky-sport-4-nz.png" group-title="⭐⭐SPORTS⭐⭐",SKY SPORT 4 NZ (TMAXAPP)
-###https://tmaxapp.site/8wirwjs76erftg/skysport4nz.m3u8
-https://tmaxapp.site/8wirwjs76erftg/skysport4nz97xdfg.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sky-sport-5-nz.png" group-title="⭐⭐SPORTS⭐⭐",SKY SPORT 5 NZ (TMAXAPP)
-https://tmaxapp.site/8wirwjs76erftg/skysport5nz.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sky-sport-6-nz.png" group-title="⭐⭐SPORTS⭐⭐",SKY SPORT 6 NZ (TMAXAPP)
-https://tmaxapp.site/8wirwjs76erftg/skysport6nz.m3u8
-#https://tmaxapp.site/8wirwjs76erftg/skysport6nz47z58f.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sky-sport-7-nz.png" group-title="⭐⭐SPORTS⭐⭐",SKY SPORT 7 NZ (TMAXAPP)
-https://tmaxapp.site/8wirwjs76erftg/skysport7nz.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sky-sport-8-nz.png" group-title="⭐⭐SPORTS⭐⭐",SKY SPORT 8 NZ (TMAXAPP)
-###https://tmaxapp.site/8wirwjs76erftg/skysport8nz.m3u8
-https://tmaxapp.site/8wirwjs76erftg/skysport8nz74xx7da.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sky-sport-9-nz.png" group-title="⭐⭐SPORTS⭐⭐",SKY SPORT 9 NZ (TMAXAPP)
-#https://tmaxapp.site/8wirwjs76erftg/skysport9nz.m3u8
-https://tmaxapp.site/8wirwjs76erftg/skysport9nzcsfgc85v8.m3u8
-
-#EXTINF:-1 tvg-logo="https://imglink.cc/cdn/kIiut6WBq0.jpg" group-title="⭐⭐SPORTS⭐⭐",BeIN Sports Xtra
-https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
-
-#EXTINF:-1 tvg-logo="https://imglink.cc/cdn/kIiut6WBq0.jpg" group-title="⭐⭐SPORTS⭐⭐",BeIN Sports Xtra
-https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
-
-#========================================================  ====================================================================
-=======================================================  ====================================================================
-====================================================== END LIST ====================================================================
-
 ############$$##################################################
 
 #EXTINF:-1 group-title="DOCUMENTRY"tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2yqxpHwbUFO64i1pFTSJpSt7DuUrPQLvwGA&usqp=CAU",001.Travel
@@ -2906,16 +2585,10 @@ https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist/amg00
 #EXTINF:-1 group-title="DOCUMENTRY"tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwK3jkol96bdM5Q4GnKZcnAGk3lLqLUiVJMMxOAVvRqQ&s=10",008.NetGeoWild
 https://fl1.moveonjoy.com/Nat_Geo_Wild/index.m3u8
 
-
-
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@##@@@@#@@@@@@@@@@@@@@
-
-@@@@@###@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-
+@@@@###@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 @@#@##@@@@@@@@@@@@@@@@@@@@@@@@@#######@@@@@@@@@@@##@@@@@@@@@@@@@@@
-
 #######№####################################################££££££##################
-
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#@#@@@@#@@@@@@@@@@@@@@@@@@
 
 #EXTINF:-0 group-title="ช่อง3BBGIGATV" tvg-id="HBOHits.th" tvg-logo="https://i.postimg.cc/tJhns8pz/hitsth.png", HBO Hits
@@ -2962,11 +2635,8 @@ https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/304/304.mpd
 https://github.com/BONDdata/m3u8/raw/refs/heads/main/aisDiscover.m3u8
 
 @@@@@@@@@@#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-
 @@@@@@@@@#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#@#@#@####
-
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#@@@@@@@#@@@@@@@@@@@@@#@@#@########@@@@@@#@#
-
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@#####@@@###@@@@@@@@@@@@#@#@#@############
 
 #EXTINF:-1 tvg-id="411.astro" tvg-logo="https://linear-poster.astro.com.my/prod/logo/HBO_v1.png" group-title="Movies",HBO
@@ -3036,15 +2706,8 @@ https://atemeshield1-voe.sysln.id/live/eds/TvNMoviesHD/mpd/TvNMoviesHD.mpd
 
 
 ✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓✓
-
-
-
-
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-
-
-
-<=========================================================== KIDS ================================================================================>
+========================================================== KIDS ================================================================================>
 
 
 #EXTVLCOPT:http-referrer=https://www.firstmedia.com
@@ -3294,13 +2957,3 @@ http://panel.sulu1.cc:2052/travis1/travis1/877
 #EXTINF:-1 tvg-id="togethertv.uk" tvg-name="Together TV FHD" tvg-logo="http://www.tmsimg.com/assets/s24677_ll_h3_aa.png" group-title="Documentary",Together TV FHD
 http://panel.sulu1.cc:2052/travis1/travis1/9818
 
-
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-
-
-
-#EXTM3U
-
-
-
-<========================================================= NEWS =========================================================
